@@ -8,3 +8,4 @@ routes
 start_ideas
 my_fish_auto/__pycache__
 my_fish_auto/photos
+.env
