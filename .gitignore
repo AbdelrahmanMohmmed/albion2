@@ -1,0 +1,10 @@
+venv
+computer_vision/__pycache__
+Data
+computer_vision/yolov8n.pt
+downloaded_files
+market/__pycache__
+routes
+start_ideas
+my_fish_auto/__pycache__
+my_fish_auto/photos

@@ -1,0 +1,25 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 18
+
+names:
+  0: depletedmobOre_t3
+  1: fiber_t2
+  2: fiber_t3
+  3: fiber_t4
+  4: fiber_t5
+  5: mobOre_t3
+  6: ore_t2
+  7: ore_t3
+  8: ore_t4
+  9: ore_t5
+  10: rock_t1
+  11: rock_t2
+  12: rock_t3
+  13: rock_t4
+  14: rock_t5
+  15: wood_t3
+  16: wood_t4
+  17: wood_t5
